@@ -23,8 +23,4 @@ An interactive 3D Rubik's Cube experience built with Three.js, featuring smooth 
 
 ## Live Preview
 
-Project preview
-
-## Live Preview
-
-**Click here to view the project**
+[**Click here to view the project**](https://hickmannnn.github.io/magic-cube-3D-project/)
